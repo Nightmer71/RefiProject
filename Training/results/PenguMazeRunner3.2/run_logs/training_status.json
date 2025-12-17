@@ -1,0 +1,38 @@
+{
+    "AgentPengu": {
+        "checkpoints": [
+            {
+                "steps": 499987,
+                "file_path": "results/PenguMazeRunner3.2/AgentPengu/AgentPengu-499987.onnx",
+                "reward": -0.057256284293361465,
+                "creation_time": 1765898863.7639499,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.2/AgentPengu/AgentPengu-499987.pt"
+                ]
+            },
+            {
+                "steps": 660678,
+                "file_path": "results/PenguMazeRunner3.2/AgentPengu/AgentPengu-660678.onnx",
+                "reward": -0.07094828906501162,
+                "creation_time": 1765899069.8838797,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.2/AgentPengu/AgentPengu-660678.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 660678,
+            "file_path": "results/PenguMazeRunner3.2/AgentPengu.onnx",
+            "reward": -0.07094828906501162,
+            "creation_time": 1765899069.8838797,
+            "auxillary_file_paths": [
+                "results/PenguMazeRunner3.2/AgentPengu/AgentPengu-660678.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cu128"
+    }
+}

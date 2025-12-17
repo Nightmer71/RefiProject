@@ -1,0 +1,56 @@
+{
+    "AgentPengu": {
+        "checkpoints": [
+            {
+                "steps": 499998,
+                "file_path": "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-499998.onnx",
+                "reward": -0.11011367373176664,
+                "creation_time": 1765896285.5006793,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-499998.pt"
+                ]
+            },
+            {
+                "steps": 999992,
+                "file_path": "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-999992.onnx",
+                "reward": -0.08280171784732876,
+                "creation_time": 1765897174.7677183,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-999992.pt"
+                ]
+            },
+            {
+                "steps": 1499984,
+                "file_path": "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-1499984.onnx",
+                "reward": -0.06693576686926371,
+                "creation_time": 1765898080.8891,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-1499984.pt"
+                ]
+            },
+            {
+                "steps": 1500044,
+                "file_path": "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-1500044.onnx",
+                "reward": -0.06714336280861209,
+                "creation_time": 1765898080.941196,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-1500044.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1500044,
+            "file_path": "results/PenguMazeRunner3.1/AgentPengu.onnx",
+            "reward": -0.06714336280861209,
+            "creation_time": 1765898080.941196,
+            "auxillary_file_paths": [
+                "results/PenguMazeRunner3.1/AgentPengu/AgentPengu-1500044.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cu128"
+    }
+}

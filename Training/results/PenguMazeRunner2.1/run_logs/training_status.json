@@ -1,0 +1,47 @@
+{
+    "AgentPengu": {
+        "checkpoints": [
+            {
+                "steps": 499991,
+                "file_path": "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-499991.onnx",
+                "reward": -0.206608243280807,
+                "creation_time": 1765889716.4654343,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-499991.pt"
+                ]
+            },
+            {
+                "steps": 999986,
+                "file_path": "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-999986.onnx",
+                "reward": -0.21929188361384097,
+                "creation_time": 1765892658.6607301,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-999986.pt"
+                ]
+            },
+            {
+                "steps": 1000018,
+                "file_path": "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-1000018.onnx",
+                "reward": -0.21929188361384097,
+                "creation_time": 1765892658.7078462,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-1000018.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000018,
+            "file_path": "results/PenguMazeRunner2.1/AgentPengu.onnx",
+            "reward": -0.21929188361384097,
+            "creation_time": 1765892658.7078462,
+            "auxillary_file_paths": [
+                "results/PenguMazeRunner2.1/AgentPengu/AgentPengu-1000018.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cu128"
+    }
+}

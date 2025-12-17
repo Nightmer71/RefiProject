@@ -1,0 +1,65 @@
+{
+    "AgentPengu": {
+        "checkpoints": [
+            {
+                "steps": 499988,
+                "file_path": "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-499988.onnx",
+                "reward": 0.4485152754190346,
+                "creation_time": 1765903066.1268005,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-499988.pt"
+                ]
+            },
+            {
+                "steps": 999993,
+                "file_path": "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-999993.onnx",
+                "reward": 0.5678127739783024,
+                "creation_time": 1765903678.1307318,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-999993.pt"
+                ]
+            },
+            {
+                "steps": 1499994,
+                "file_path": "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-1499994.onnx",
+                "reward": 0.6654520914718949,
+                "creation_time": 1765904283.766878,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-1499994.pt"
+                ]
+            },
+            {
+                "steps": 1999986,
+                "file_path": "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-1999986.onnx",
+                "reward": 0.5939207066085425,
+                "creation_time": 1765904873.0227141,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-1999986.pt"
+                ]
+            },
+            {
+                "steps": 2000004,
+                "file_path": "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-2000004.onnx",
+                "reward": 0.5931250983924613,
+                "creation_time": 1765904873.0761526,
+                "auxillary_file_paths": [
+                    "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-2000004.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2000004,
+            "file_path": "results/PenguMazeRunner3.5/AgentPengu.onnx",
+            "reward": 0.5931250983924613,
+            "creation_time": 1765904873.0761526,
+            "auxillary_file_paths": [
+                "results/PenguMazeRunner3.5/AgentPengu/AgentPengu-2000004.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.8.0+cu128"
+    }
+}
